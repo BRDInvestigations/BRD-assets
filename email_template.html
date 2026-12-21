@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BRD Investigations - Email Template Test</title>
+</head>
+<body style="margin:0; padding:0; background-color:#eef1f5; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;">
+
+  <!-- Helper Toolbar for Gmail Web (excluded from copied email body) -->
+  <div id="helper-panel" style="max-width:680px; margin:18px auto 0 auto; background-color:#0f2b4c; color:#ffffff; border-radius:8px; padding:16px 20px; box-sizing:border-box; box-shadow:0 4px 14px rgba(15,43,76,0.16);">
+    <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; margin-bottom:12px; border-bottom:1px solid rgba(255,255,255,0.16); padding-bottom:12px;">
+      <div>
+        <div style="font-size:14px; font-weight:700; letter-spacing:0.3px;">BRD Investigations &middot; Email Template Test Helper</div>
+        <div style="font-size:12.5px; color:#cbd5e1; margin-top:3px;">Open this file full-screen in Chrome (not Drive preview) &rarr; click <strong>Copy Visual Email for Gmail</strong> &rarr; press <strong>Ctrl+V</strong> in Gmail.</div>
+      </div>
+      <button onclick="copyRenderedEmail()" id="copy-email-btn" style="background-color:#ffffff; color:#0f2b4c; border:none; padding:10px 18px; border-radius:5px; font-weight:700; font-size:13px; cursor:pointer; box-shadow:0 1px 3px rgba(0,0,0,0.15);">Copy Visual Email for Gmail</button>
+    </div>
+
+    <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; font-size:12.5px; line-height:1.85; color:#e2e8f0;">
+      <div>
+        <div><strong>To (Test):</strong> <code style="background:rgba(255,255,255,0.12); padding:2px 7px; border-radius:3px; color:#ffffff;">editor@brdinvestigations.co.uk</code> <button onclick="copyField('editor@brdinvestigations.co.uk', this)" style="margin-left:6px; background:transparent; color:#cbd5e1; border:1px solid rgba(255,255,255,0.3); border-radius:3px; padding:1px 8px; font-size:11px; cursor:pointer;">Copy</button></div>
+        <div><strong>Subject:</strong> <code style="background:rgba(255,255,255,0.12); padding:2px 7px; border-radius:3px; color:#ffffff;">Template test: BRD Investigations press enquiry layout</code> <button onclick="copyField('Template test: BRD Investigations press enquiry layout', this)" style="margin-left:6px; background:transparent; color:#cbd5e1; border:1px solid rgba(255,255,255,0.3); border-radius:3px; padding:1px 8px; font-size:11px; cursor:pointer;">Copy</button></div>
+      </div>
+      <label style="display:flex; align-items:center; gap:7px; background:rgba(255,255,255,0.1); padding:7px 11px; border-radius:5px; cursor:pointer; font-size:12px;">
+        <input type="checkbox" id="toggle-footer" checked onchange="toggleFooter()" style="cursor:pointer;">
+        <span>Include HTML legal footer <em style="color:#cbd5e1;">(untick if using Gmail auto-signature)</em></span>
+      </label>
+    </div>
+  </div>
+
+  <!-- Pure inline-CSS email wrapper copied into Gmail / Outlook / Apple Mail -->
+  <div id="brd-email-content">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#eef1f5; width:100%; margin:0; padding:24px 12px;">
+      <tr>
+        <td align="center">
+          <table role="presentation" width="660" cellpadding="0" cellspacing="0" border="0" style="width:660px; max-width:660px; margin:0 auto; background-color:#ffffff; border:1px solid #d5dce4; border-top:5px solid #0f2b4c;">
+
+            <!-- Official BRD Investigations Masthead Logo Header (#f8f9fb matches flattened logo background) -->
+            <tr>
+              <td align="center" style="padding:28px 32px 20px 32px; background-color:#f8f9fb; border-bottom:1px solid #e3e8ee;">
+                <a href="https://www.brdinvestigations.co.uk/" target="_blank" style="text-decoration:none; color:#0f2b4c;">
+                  <img src="https://raw.githubusercontent.com/BRDInvestigations/BRD-assets/refs/heads/main/BRD_Investigations_Header_Logo_BG_Removed.webp" alt="BRD INVESTIGATIONS" width="460" style="display:block; max-width:460px; width:100%; height:auto; border:0; font-family:Georgia, 'Times New Roman', serif; font-size:24px; font-weight:bold; letter-spacing:1.5px; color:#0f2b4c;" />
+                </a>
+              </td>
+            </tr>
+
+            <!-- Navy Editorial Metadata Strip -->
+            <tr>
+              <td style="padding:10px 32px; background-color:#0f2b4c; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; font-size:11px; font-weight:700; letter-spacing:1.2px; text-transform:uppercase; color:#ffffff;">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                  <tr>
+                    <td align="left" style="color:#ffffff;">Press Enquiry &amp; Right of Reply (Template Test)</td>
+                    <td align="right" style="color:#cbd5e1; font-weight:600;">21 December 2026</td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Formal Recipient Reference Strip -->
+            <tr>
+              <td style="padding:12px 32px; background-color:#f1f5f9; border-bottom:1px solid #e2e8f0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; font-size:12.5px; line-height:1.5; color:#334155;">
+                <strong>FAO:</strong> [Recipient Name], [Job Title], [Organisation Name]<br>
+                <strong>Copy:</strong> Press &amp; Media Enquiries (<span style="color:#0f2b4c;">press@organisation.gov.uk</span>)
+              </td>
+            </tr>
+
+            <!-- Main Editorial Body -->
+            <tr>
+              <td style="padding:28px 32px 22px 32px; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; font-size:15px; line-height:1.65; color:#1e293b;">
+
+                <p style="margin:0 0 18px 0; font-size:15px; color:#0f172a; font-weight:600;">Dear [Name / Press Office],</p>
+
+                <p style="margin:0 0 16px 0;">This is a live formatting test for the <strong>BRD Investigations</strong> editorial email template. It checks that the flattened masthead header blends seamlessly into the top banner, maintains full desktop width in Gmail and Outlook, and remains crisp in mobile and Dark Mode views.</p>
+
+                <p style="margin:0 0 20px 0;">Ahead of publication, our standard right-of-reply format pairs a short factual summary of key public-record figures with clear, numbered questions anchored to published accounts, audit filings, or parliamentary records:</p>
+
+                <!-- Key Public-Record Figures Summary Strip -->
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 24px 0; border:1px solid #cbd5e1; background-color:#f8fafc;">
+                  <tr>
+                    <td colspan="4" style="padding:8px 14px; background-color:#e2e8f0; font-size:11px; font-weight:700; letter-spacing:0.9px; text-transform:uppercase; color:#0f2b4c;">
+                      Sample Key Figures Bar (Optional Per Story)
+                    </td>
+                  </tr>
+                  <tr>
+                    <td width="25%" valign="top" style="padding:12px 10px; border-right:1px solid #e2e8f0; text-align:center;">
+                      <div style="font-size:17px; font-weight:700; color:#0f2b4c;">&pound;12.4m</div>
+                      <div style="font-size:11.5px; color:#475569; margin-top:2px;">Sample capital figure</div>
+                    </td>
+                    <td width="25%" valign="top" style="padding:12px 10px; border-right:1px solid #e2e8f0; text-align:center;">
+                      <div style="font-size:17px; font-weight:700; color:#0f2b4c;">48 Hours</div>
+                      <div style="font-size:11.5px; color:#475569; margin-top:2px;">Standard reply window</div>
+                    </td>
+                    <td width="25%" valign="top" style="padding:12px 10px; border-right:1px solid #e2e8f0; text-align:center;">
+                      <div style="font-size:17px; font-weight:700; color:#0f2b4c;">3 Records</div>
+                      <div style="font-size:11.5px; color:#475569; margin-top:2px;">Primary sources cited</div>
+                    </td>
+                    <td width="25%" valign="top" style="padding:12px 10px; text-align:center;">
+                      <div style="font-size:17px; font-weight:700; color:#0f2b4c;">On Record</div>
+                      <div style="font-size:11.5px; color:#475569; margin-top:2px;">Right-of-reply status</div>
+                    </td>
+                  </tr>
+                </table>
+
+                <!-- Sample Numbered Questions -->
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 12px 0;">
+                  <tr>
+                    <td style="padding:14px 16px; background-color:#f8fafc; border-left:3px solid #0f2b4c; font-size:14.5px; line-height:1.6; color:#1e293b;">
+                      <strong style="color:#0f2b4c; display:block; margin-bottom:4px;">1. Sample governance and public-spending question</strong>
+                      Published financial papers show expenditure on the programme rose above its original approved budget without a documented contingency reserve. What formal risk review was completed prior to authorising the additional borrowing, and which committee approved it?
+                    </td>
+                  </tr>
+                  <tr><td style="height:12px; font-size:1px; line-height:1px;">&nbsp;</td></tr>
+
+                  <tr>
+                    <td style="padding:14px 16px; background-color:#f8fafc; border-left:3px solid #0f2b4c; font-size:14.5px; line-height:1.6; color:#1e293b;">
+                      <strong style="color:#0f2b4c; display:block; margin-bottom:4px;">2. Sample accountability and transparency question</strong>
+                      In light of external audit recommendations published earlier this year, what steps have been taken to strengthen internal financial controls, and will the full review report be published for local residents?
+                    </td>
+                  </tr>
+                </table>
+
+                <!-- Deadline Callout Box -->
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:18px 0 24px 0; background-color:#f1f5f9; border:1px solid #cbd5e1;">
+                  <tr>
+                    <td style="padding:14px 18px; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; font-size:14px; line-height:1.55; color:#0f172a;">
+                      <strong style="color:#0f2b4c; text-transform:uppercase; font-size:11.5px; letter-spacing:0.8px; display:block; margin-bottom:4px;">Response Deadline</strong>
+                      Please send any on-the-record statement or factual clarification by <strong>5:00 pm on Wednesday 23 December 2026</strong> so that your position can be reflected fairly and accurately prior to publication.
+                    </td>
+                  </tr>
+                </table>
+
+                <!-- Editorial Sign-off -->
+                <p style="margin:0 0 6px 0;">Kind regards,</p>
+                <p style="margin:0; font-weight:700; color:#0f2b4c; font-size:15px;">The Editor</p>
+                <p style="margin:2px 0 0 0; font-size:13.5px; color:#475569;">BRD Investigations &middot; Independent Public-Interest Journalism<br>
+                <a href="https://www.brdinvestigations.co.uk/" style="color:#0f2b4c; text-decoration:underline;">www.brdinvestigations.co.uk</a> &middot; <a href="mailto:editor@brdinvestigations.co.uk" style="color:#0f2b4c; text-decoration:underline;">editor@brdinvestigations.co.uk</a></p>
+
+              </td>
+            </tr>
+
+            <!-- Legal & Editorial Footer (can be toggled off if using Gmail auto-signature) -->
+            <tr id="template-footer-row">
+              <td style="padding:20px 32px; background-color:#f8f9fb; border-top:1px solid #e2e8f0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; font-size:11.5px; line-height:1.55; color:#64748b;">
+                <p style="margin:0 0 8px 0;">
+                  <strong style="color:#334155;">BRD Investigations:</strong>
+                  <a href="https://www.brdinvestigations.co.uk/" style="color:#0f2b4c; text-decoration:none;">Website</a> &nbsp;|&nbsp;
+                  <a href="https://x.com/brdinvestigate" style="color:#0f2b4c; text-decoration:none;">X (@brdinvestigate)</a> &nbsp;|&nbsp;
+                  <a href="https://www.facebook.com/BRDInvestigations" style="color:#0f2b4c; text-decoration:none;">Facebook</a> &nbsp;|&nbsp;
+                  <a href="https://www.brdinvestigations.co.uk/p/editorial-integrity-policy.html" style="color:#0f2b4c; text-decoration:none;">Editorial &amp; Integrity Policy</a>
+                </p>
+                <p style="margin:0 0 8px 0;"><strong>Confidentiality &amp; Legal Notice:</strong> This correspondence and any attachments are intended solely for the addressee(s) for journalistic and public-interest reporting purposes. If you have received this email in error, please notify <a href="mailto:editor@brdinvestigations.co.uk" style="color:#475569;">editor@brdinvestigations.co.uk</a> immediately and delete it from your system.</p>
+                <p style="margin:0;"><strong>Data Protection:</strong> Personal data is processed in accordance with UK data protection legislation, including the journalistic public-interest provisions of the Data Protection Act 2018. See our <a href="https://www.brdinvestigations.co.uk/p/privacy-policy.html" style="color:#475569;">Privacy Policy</a> for details.</p>
+              </td>
+            </tr>
+
+          </table>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+  <script>
+    function toggleFooter() {
+      const footerRow = document.getElementById('template-footer-row');
+      const checked = document.getElementById('toggle-footer').checked;
+      footerRow.style.display = checked ? 'table-row' : 'none';
+    }
+
+    async function copyRenderedEmail() {
+      const container = document.getElementById('brd-email-content');
+      const btn = document.getElementById('copy-email-btn');
+      const includeFooter = document.getElementById('toggle-footer').checked;
+
+      // Clone so hidden footer is cleanly removed from clipboard HTML if unchecked
+      const clone = container.cloneNode(true);
+      if (!includeFooter) {
+        const f = clone.querySelector('#template-footer-row');
+        if (f) f.remove();
+      }
+
+      const html = clone.innerHTML;
+      const text = clone.innerText;
+      try {
+        if (navigator.clipboard && window.ClipboardItem) {
+          const item = new ClipboardItem({
+            'text/html': new Blob([html], { type: 'text/html' }),
+            'text/plain': new Blob([text], { type: 'text/plain' })
+          });
+          await navigator.clipboard.write([item]);
+        } else {
+          const range = document.createRange();
+          range.selectNodeContents(container);
+          const sel = window.getSelection();
+          sel.removeAllRanges();
+          sel.addRange(range);
+          document.execCommand('copy');
+          sel.removeAllRanges();
+        }
+        btn.textContent = 'Copied! Now press Ctrl+V in Gmail';
+        btn.style.backgroundColor = '#dcfce7';
+        btn.style.color = '#166534';
+      } catch (err) {
+        btn.textContent = 'Select email card below & press Ctrl+C';
+      }
+    }
+
+    async function copyField(value, buttonEl) {
+      try {
+        await navigator.clipboard.writeText(value);
+        const orig = buttonEl.textContent;
+        buttonEl.textContent = 'Copied';
+        setTimeout(() => { buttonEl.textContent = orig; }, 1600);
+      } catch (err) {}
+    }
+  </script>
+</body>
+</html>
